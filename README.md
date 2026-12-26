@@ -46,7 +46,7 @@ claude mcp add --transport http pmb http://localhost:8000/mcp
 
 ## deployment
 
-via (https://horizon.prefect.io/)
+via <https://horizon.prefect.io/>
 
 ```bash
 claude mcp add --transport http pmb-stats https://pmb-stats.fastmcp.app/mcp
