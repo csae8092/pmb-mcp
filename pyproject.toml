@@ -1,0 +1,10 @@
+[project]
+name = "pmb-mcp"
+version = "0.1.0"
+description = "MCP server for statistical questions about the PMB (Personen der Moderne Basis)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=4.2.11",
+    "httpx>=0.28",
+]
