@@ -7,7 +7,7 @@ Examples of the questions it is meant for are collected in [docs/examples.md](do
 ## Tools
 
 | Tool | Purpose |
-|---|---|
+| --- | --- |
 | `search_entities` | Find PMB ids by name (needed for every id-based filter) |
 | `count_entities` | Count persons, places, institutions, events or works with filters and groups |
 | `count_relations_of_entity` | Count the relations of one entity, e.g. theatre vs. cinema events |
@@ -30,7 +30,7 @@ The server is then available at `http://localhost:8000/mcp`.
 To change the address or the data source, set these environment variables:
 
 | Variable | Default |
-|---|---|
+| --- | --- |
 | `MCP_HOST` | `0.0.0.0` (all network interfaces) |
 | `MCP_PORT` | `8000` |
 | `MCP_PATH` | `/mcp` |
@@ -42,4 +42,12 @@ For example, with Claude Code:
 
 ```bash
 claude mcp add --transport http pmb http://localhost:8000/mcp
+```
+
+## deployment
+
+via (https://horizon.prefect.io/)
+
+```bash
+claude mcp add --transport http pmb-stats https://pmb-stats.fastmcp.app/mcp
 ```
